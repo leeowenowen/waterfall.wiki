@@ -2,8 +2,10 @@
   * [SMART/PDCA](https://github.com/leeowenowen/waterfall/wiki/%E6%96%B9%E6%B3%95%E8%AE%BA)
   * [结果导向]
   * 项目管理
-    - [九大知识领域](https://github.com/leeowenowen/waterfall/wiki/%E4%B9%9D%E5%A4%A7%E7%9F%A5%E8%AF%86%E9%A2%86%E5%9F%9F
-    - [CMMI（能力成熟度模型)]
+    - [CMMI](https://github.com/leeowenowen/waterfall/wiki/CMMI)
+    - [九大知识领域](https://github.com/leeowenowen/waterfall/wiki/%E4%B9%9D%E5%A4%A7%E7%9F%A5%E8%AF%86%E9%A2%86%E5%9F%9F)
+    - 目标管理
+    - 过程管理
 - 实践
   * 定目标
   * 做事
