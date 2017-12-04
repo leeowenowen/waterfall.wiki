@@ -13,6 +13,7 @@
   * TODO
   * [PPT](https://github.com/leeowenowen/waterfall/wiki/PPT)
 - 最佳实践
+  * 目标制定
   * 任务拆分
   * 工作量评估
   * 每日工作
