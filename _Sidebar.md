@@ -6,12 +6,15 @@
     - [九大知识领域](https://github.com/leeowenowen/waterfall/wiki/%E4%B9%9D%E5%A4%A7%E7%9F%A5%E8%AF%86%E9%A2%86%E5%9F%9F)
     - 目标管理
     - 过程管理
-- 最佳实践
-  * 定目标
-  * 做事
 - 实施
   * 目标
   * 项目
   * 产品与运营
   * TODO
   * [PPT](https://github.com/leeowenowen/waterfall/wiki/PPT)
+- 最佳实践
+  * 任务拆分
+  * 工作量评估
+  * 每日工作
+  * 工作汇报（日报，周报）
+  * 
