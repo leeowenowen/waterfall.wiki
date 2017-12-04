@@ -11,7 +11,7 @@
   * 做事
 - 实施
   * 目标
-    - ROI
-    - 提高信用度
+  * 项目
+  * 产品与运营
   * TODO
   * [PPT](https://github.com/leeowenowen/waterfall/wiki/PPT)
