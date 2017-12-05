@@ -4,7 +4,7 @@
     - [CMMI](https://github.com/leeowenowen/waterfall/wiki/CMMI)
     - [P-CMMI]
     - [九大知识领域](https://github.com/leeowenowen/waterfall/wiki/%E4%B9%9D%E5%A4%A7%E7%9F%A5%E8%AF%86%E9%A2%86%E5%9F%9F)
-  * [信息同步]
+  * [信息同步](https://github.com/leeowenowen/waterfall/wiki/%E4%BF%A1%E6%81%AF%E5%90%8C%E6%AD%A5)
 - 实施
   * [结果导向与目标制定](https://github.com/leeowenowen/waterfall/wiki/%E7%9B%AE%E6%A0%87%E5%AF%BC%E5%90%91)
   * 项目
