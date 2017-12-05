@@ -8,7 +8,6 @@
   * [结果导向与目标制定](https://github.com/leeowenowen/waterfall/wiki/%E7%9B%AE%E6%A0%87%E5%AF%BC%E5%90%91)
   * 项目
   * [产品与运营](https://github.com/leeowenowen/waterfall/wiki/%E4%BA%A7%E5%93%81%E4%B8%8E%E8%BF%90%E8%90%A5)
-  * TODO
   * [PPT](https://github.com/leeowenowen/waterfall/wiki/PPT)
 - 最佳实践
   * 目标制定
@@ -16,4 +15,3 @@
   * 工作量评估
   * 每日工作
   * 工作汇报（日报，周报）
-  * 
