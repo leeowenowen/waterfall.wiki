@@ -7,7 +7,7 @@
 - 实施
   * [结果导向与目标制定](https://github.com/leeowenowen/waterfall/wiki/%E7%9B%AE%E6%A0%87%E5%AF%BC%E5%90%91)
   * 项目
-  * 产品与运营
+  * [产品与运营]
   * TODO
   * [PPT](https://github.com/leeowenowen/waterfall/wiki/PPT)
 - 最佳实践
