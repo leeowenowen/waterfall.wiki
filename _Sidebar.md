@@ -12,7 +12,7 @@
   * [产品与运营](https://github.com/leeowenowen/waterfall/wiki/%E4%BA%A7%E5%93%81%E4%B8%8E%E8%BF%90%E8%90%A5)
   * [PPT](https://github.com/leeowenowen/waterfall/wiki/PPT)
 - 经验总结
-  * [项目]（https://github.com/leeowenowen/waterfall/wiki/%E9%A1%B9%E7%9B%AE）
+  * [项目](https://github.com/leeowenowen/waterfall/wiki/%E9%A1%B9%E7%9B%AE)
 - 最佳实践
   * 目标制定
   * 任务拆分
