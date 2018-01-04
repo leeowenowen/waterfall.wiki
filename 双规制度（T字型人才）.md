@@ -14,7 +14,7 @@
     - 技术能力  
       技术是产品的基石，是第一生产力，用技术实现产品，并最大化的优化产品的体验是技术始终不渝要做的事情。
     - 项目能力  
-      参考[项目管理]（https://github.com/leeowenowen/waterfall/wiki/CMMI）
+      参考[项目管理](https://github.com/leeowenowen/waterfall/wiki/CMMI)
   * 横向  
     - 专注能力  
       专注能力是强烈的目标意识产生的驱动力。
@@ -23,7 +23,7 @@
       * 钝感力  
         钝感力是排除外部干扰的能力，在目标面前，一切阻碍都被弱化，从而不断强化目标及达成目标。
     - 任务拆解能力  
-      见[目标与任务拆解]（https://github.com/leeowenowen/waterfall/wiki/%E7%9B%AE%E6%A0%87%E5%88%B6%E5%AE%9A%E4%B8%8E%E4%BB%BB%E5%8A%A1%E6%8B%86%E8%A7%A3）
+      见[目标与任务拆解](https://github.com/leeowenowen/waterfall/wiki/%E7%9B%AE%E6%A0%87%E5%88%B6%E5%AE%9A%E4%B8%8E%E4%BB%BB%E5%8A%A1%E6%8B%86%E8%A7%A3)
     - 沟通能力  
       沟通能力涉及多个方面，对我来说怎么样先把脸皮练厚是个重点。不敢开口，不敢拒绝，顾这顾那是我最大的阻碍。
     - 协调能力  
