@@ -14,7 +14,7 @@
     - 技术能力  
       技术是产品的基石，是第一生产力，用技术实现产品，并最大化的优化产品的体验是技术始终不渝要做的事情。
     - 项目能力  
-      参考[项目管理](https://github.com/leeowenowen/waterfall/wiki/CMMI)
+      见[项目管理](https://github.com/leeowenowen/waterfall/wiki/CMMI)
   * 横向  
     - 专注能力  
       专注能力是强烈的目标意识产生的驱动力。
