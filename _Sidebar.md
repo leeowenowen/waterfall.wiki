@@ -17,6 +17,7 @@
   * [项目](https://github.com/leeowenowen/waterfall/wiki/%E9%A1%B9%E7%9B%AE)
 - 课题
   * [企业国际化](https://github.com/leeowenowen/waterfall/wiki/%E4%BC%81%E4%B8%9A%E5%9B%BD%E9%99%85%E5%8C%96)
+  * [企业成本分析](https://github.com/leeowenowen/waterfall/wiki/%E4%BC%81%E4%B8%9A%E6%88%90%E6%9C%AC)
 - 最佳实践
   * 目标制定
   * 任务拆分
