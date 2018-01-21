@@ -1,5 +1,6 @@
 - 理论
   * [SMART/PDCA](https://github.com/leeowenowen/waterfall/wiki/%E6%96%B9%E6%B3%95%E8%AE%BA)
+  * [SWOT](https://github.com/leeowenowen/waterfall/wiki/SWOT)
   * 项目管理
     - [CMMI](https://github.com/leeowenowen/waterfall/wiki/CMMI)
     - [P-CMMI]
