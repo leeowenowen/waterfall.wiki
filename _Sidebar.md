@@ -9,6 +9,7 @@
   * [培训](https://github.com/leeowenowen/waterfall/wiki/%E5%9F%B9%E8%AE%AD)
   * [目标制定与任务拆解](https://github.com/leeowenowen/waterfall/wiki/%E7%9B%AE%E6%A0%87%E5%88%B6%E5%AE%9A%E4%B8%8E%E4%BB%BB%E5%8A%A1%E6%8B%86%E8%A7%A3)
   * [双规制度(T字型人才)](https://github.com/leeowenowen/waterfall/wiki/%E5%8F%8C%E8%A7%84%E5%88%B6%E5%BA%A6%EF%BC%88T%E5%AD%97%E5%9E%8B%E4%BA%BA%E6%89%8D%EF%BC%89)
+  * [规则的制定与灰度把控](https://github.com/leeowenowen/waterfall/wiki/%E8%A7%84%E5%88%99%E7%9A%84%E5%88%B6%E5%AE%9A%E4%B8%8E%E7%81%B0%E5%BA%A6%E7%9A%84%E6%8A%8A%E6%8E%A7)
 - 实施
   * [结果导向与目标制定](https://github.com/leeowenowen/waterfall/wiki/%E7%9B%AE%E6%A0%87%E5%AF%BC%E5%90%91)
   * 项目
