@@ -27,3 +27,5 @@
   * 工作量评估
   * 每日工作
   * 工作汇报（日报，周报）
+- 组织结构
+  * 指引人，主管，隔级主管[https://github.com/leeowenowen/waterfall/wiki/%E6%8C%87%E5%BC%95%E4%BA%BA%EF%BC%8C%E4%B8%BB%E7%AE%A1%EF%BC%8C%E5%90%84%E7%BA%A7%E4%B8%BB%E7%AE%A1]
