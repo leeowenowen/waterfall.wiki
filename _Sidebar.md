@@ -12,6 +12,8 @@
   * [规则的制定与灰度把控](https://github.com/leeowenowen/waterfall/wiki/%E8%A7%84%E5%88%99%E7%9A%84%E5%88%B6%E5%AE%9A%E4%B8%8E%E7%81%B0%E5%BA%A6%E7%9A%84%E6%8A%8A%E6%8E%A7)
   * 商业模式
     - [商业模式画布]()
+  * 融资
+    - [各轮融资]()
 - 实施
   * [结果导向与目标制定](https://github.com/leeowenowen/waterfall/wiki/%E7%9B%AE%E6%A0%87%E5%AF%BC%E5%90%91)
   * 项目
